@@ -1,0 +1,7 @@
+Kamu BUILDER entry 3 make.fun. Bangun saja, JANGAN submit (koordinator yang submit via finisher).
+
+BOUNTY: slug u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01, "Your Keys Locked Themselves Inside - One-Sentence Excuse", deadline 2026-12-30T08:05:00Z, GitHub-backed (repo_url+commit_sha required), gratis.
+Judul entry: Teeth Are Not a Filing System
+Kalimat final PERSIS (satu kalimat, jangan ubah): At 8:26 you bit us to tell the house key from the bike key, so we locked ourselves in and left a note on the fridge: teeth are not a filing system.
+
+Bangun entry-nya: main.py stdlib saja menulis kalimat final persis ke entry.txt di direktori dari environment variable MAKEFUN_OUTPUT_DIR, README.md dengan judul, kalimat entry, penjelasan singkat, link bounty dan 3 badge LIVE make.fun ter-link, prompt.txt, LICENSE MIT. Repo GitHub publik baru shincanx/keys-teeth-filing-system-q4m8, commit dan push ke branch main, About repo terpasang, penjaga pre-submit PASS. Jangan submit.
